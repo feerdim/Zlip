@@ -21,7 +21,7 @@ OcrLine _line(
     );
 
 /// Fixtures modeled directly on the 3 real GrabFood screenshots in
-/// `_brain/30_assets/samples/grabfood/` (1080x2400).
+/// `_brain/40_assets/samples/grabfood/` (1080x2400).
 OcrPage _samplePage1() => OcrPage(
       width: 1080,
       height: 2400,
